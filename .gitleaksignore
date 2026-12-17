@@ -1,0 +1,4 @@
+# False positives confirmed against the historical localhost-only container test.
+# Suppress only these two immutable findings; keep the full-history scan enabled.
+6e541d33e6e65f86d29e63a8c59c75ec63f2c886:.github/workflows/ci.yml:curl-auth-header:160
+6e541d33e6e65f86d29e63a8c59c75ec63f2c886:.github/workflows/ci.yml:curl-auth-header:172
